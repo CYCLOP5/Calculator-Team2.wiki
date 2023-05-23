@@ -10,7 +10,7 @@
 | Command | Description |
 | ------- | ----------- |
 | `git status` | Check status |
-| `git add [file-name.txt]` | Add a file to the staging area |
+| `git add [file-name.file-extension]` | Add a file to the staging area |
 | `git add .` | Add all new and changed files to the staging area |
 | `git commit -m "[commit message]"` | Commit changes |
 
