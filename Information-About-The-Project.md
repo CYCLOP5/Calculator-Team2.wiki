@@ -156,13 +156,16 @@ See the [development process](https://github.com/CYCLOP5/Calculator-Team2/wiki/D
 4. Push to the Branch (`git push origin feature/CoolFeature`)
 5. Open a Pull Request
 
-                        ## OR
+## Contributing with version
+
+
 1. Clone the Project
 2. Add changes made by you (`git add [file-name.file-extension]`)
 3. Commit your Changes (`git commit -m 'Add some Cool Feature'`)
 4. Push to the main (`git push`)
 5. Create a tag if it is a important change (`git tag [tagname]`)
 6. Push tags (`git push --tags)
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
