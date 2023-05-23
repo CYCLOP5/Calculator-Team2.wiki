@@ -18,7 +18,7 @@
 
 | Command | Description |
 | ------- | ----------- |
-| `git checkout -` | Switch to the branch last checked out |
+| `git checkout ` | Used to checkout previous commits/tags and different branches (if any). |
 
 
 ### Sharing & Updating Projects
