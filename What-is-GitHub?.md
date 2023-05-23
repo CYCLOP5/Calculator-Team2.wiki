@@ -8,6 +8,8 @@ Git is a distributed version control system (DVCS) that allows developers to tra
 # Key Concepts in Git
 ## Repository
 A Git repository is a collection of files and directories that are being tracked by Git. It is typically stored in a dedicated folder in the file system of a computer. Every Git repository contains the complete history of the project, including all the changes that have been made to the code.
+
+
 ![uRGWZ7B](https://github.com/CYCLOP5/Calculator-Team2/assets/85669579/41f489a1-c75a-4945-b49a-bd1bec4055f7)
 
 ## Commit
