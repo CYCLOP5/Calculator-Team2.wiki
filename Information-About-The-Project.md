@@ -187,6 +187,9 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 * Anvi Jawrewal
 * Utkarsh Singh , Uttar Pradesh.
 
+![image](https://github.com/CYCLOP5/Calculator-Team2/assets/85669579/9ad8ec33-a1b8-4c8f-a85b-092a30eac401)
+
+
 Project Link: [https://github.com/CYCLOP5/Calculator-Team2](https://github.com/CYCLOP5//Calculator-Team2)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
