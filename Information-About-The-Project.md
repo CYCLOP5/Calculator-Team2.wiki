@@ -140,7 +140,7 @@ To get a local copy up and running follow these steps.
 - [x] Main file to import code from other files.  (v1.0)
 - [x] Executable to run on any system. (v1.3)
 
-See the [open issues](https://github.com/CYCLOP5/Calculator-Team2/issues) for a full list of proposed features (and known issues).
+See the [development process](https://github.com/CYCLOP5/Calculator-Team2/wiki/Development-Process) for a full list of changes.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -156,6 +156,13 @@ See the [open issues](https://github.com/CYCLOP5/Calculator-Team2/issues) for a 
 4. Push to the Branch (`git push origin feature/CoolFeature`)
 5. Open a Pull Request
 
+                        ## OR
+1. Clone the Project
+2. Add changes made by you (`git add [file-name.file-extension]`)
+3. Commit your Changes (`git commit -m 'Add some Cool Feature'`)
+4. Push to the main (`git push`)
+5. Create a tag if it is a important change (`git tag [tagname]`)
+6. Push tags (`git push --tags)
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
