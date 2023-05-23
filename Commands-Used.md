@@ -25,7 +25,7 @@
 
 | Command | Description |
 | ------- | ----------- |
-| `git push` | Push changes to remote repository (remembered branch) |
+| `git push` | Push changes to remote repository |
 | `git pull` | Update local repository to the newest commit |
 | `git tag` | Add a tag to show versioning |
 
