@@ -164,7 +164,7 @@ See the [development process](https://github.com/CYCLOP5/Calculator-Team2/wiki/D
 3. Commit your Changes (`git commit -m 'Add some Cool Feature'`)
 4. Push to the main (`git push`)
 5. Create a tag if it is a important change (`git tag [tagname]`)
-6. Push tags (`git push --tags)
+6. Push tags (`git push --tags`)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
