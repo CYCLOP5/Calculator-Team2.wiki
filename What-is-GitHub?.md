@@ -8,12 +8,15 @@ Git is a distributed version control system (DVCS) that allows developers to tra
 # Key Concepts in Git
 ## Repository
 A Git repository is a collection of files and directories that are being tracked by Git. It is typically stored in a dedicated folder in the file system of a computer. Every Git repository contains the complete history of the project, including all the changes that have been made to the code.
+![uRGWZ7B](https://github.com/CYCLOP5/Calculator-Team2/assets/85669579/41f489a1-c75a-4945-b49a-bd1bec4055f7)
 
 ## Commit
 A commit is a fundamental concept in Git. It represents a snapshot of the codebase at a specific point in time. Each commit has a unique identifier and contains information such as the author, timestamp, and a message describing the changes made in that commit. Commits form a linear chain, allowing developers to easily navigate through the history of the project.
 
 ## Branch
 A branch in Git is an independent line of development. It allows multiple developers to work on different features or bug fixes simultaneously. Each branch has its own commits and can be merged with other branches to incorporate the changes. The main branch in Git is typically called master or main, and it represents the stable version of the codebase.
+
+![git_flow](https://github.com/CYCLOP5/Calculator-Team2/assets/85669579/a8d674f8-f34f-487a-9bcd-cce0cf75ead1)
 
 ## Remote
 A remote in Git refers to a copy of a repository that is hosted on a server, allowing for collaboration and synchronization among multiple developers. It serves as a central repository where developers can push their changes and fetch updates from others. GitHub is one of the most popular hosting services for Git repositories.
