@@ -14,6 +14,9 @@ A Git repository is a collection of files and directories that are being tracked
 
 ## Commit
 A commit is a fundamental concept in Git. It represents a snapshot of the codebase at a specific point in time. Each commit has a unique identifier and contains information such as the author, timestamp, and a message describing the changes made in that commit. Commits form a linear chain, allowing developers to easily navigate through the history of the project.
+For example the current commit history for this repository looks something like this. 
+![image](https://github.com/CYCLOP5/Calculator-Team2/assets/85669579/efe58434-d8ea-4af4-83d7-ee1212cda945)
+
 
 ## Branch
 A branch in Git is an independent line of development. It allows multiple developers to work on different features or bug fixes simultaneously. Each branch has its own commits and can be merged with other branches to incorporate the changes. The main branch in Git is typically called master or main, and it represents the stable version of the codebase.
